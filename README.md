@@ -19,11 +19,11 @@ I am a Year 1 E-commerce student at CADT in Phnom Penh. Through Week 7, I am bui
 
 | Area | Key Skills Practiced |
 | :--- | :--- |
-| GitHub & Version Control | Creating a public profile repository, structuring a README.md, and writing clear commit messages explaining what changed and why |
-| Markdown | Formatting headings, bold text, bullet lists, tables, blockquotes, and clickable links |
-| Zotero Reference Management | Organising sources into project collections, writing notes in my own words, syncing backups, and generating citations |
-| AI Verification | Fact-checking AI drafts against real work and removing false or exaggerated claims |
-| Repository Safety | Keeping public repositories professional and free of private data, passwords, or API keys |
+| GitHub & Version Control | Creating a repository and tracking changes. |
+| Markdown | Formatting text, lists, tables, and links. |
+| Zotero Reference Management | 	Organizing sources and creating citations. |
+| AI Verification | Checking AI information for accuracy. |
+| Repository Safety | Protecting private information and keeping GitHub professional. |
 
 ## Tools I Used
 
