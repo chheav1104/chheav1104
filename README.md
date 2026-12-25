@@ -20,7 +20,7 @@ I am a Year 1 E-commerce student at CADT in Phnom Penh. Through Week 7, I am bui
 | Area | Key Skills Practiced |
 | :--- | :--- |
 | GitHub & Version Control | Creating a repository and tracking changes. |
-| Markdown | Formatting text, lists, tables, and links. |
+| Prompt Engineering | 5 part formula, zero shot and few shot, Five common prompt mistakes,Iterate: prompt, review, refine |
 | Zotero Reference Management | 	Organizing sources and creating citations. |
 | AI Verification | Checking AI information for accuracy. |
 | Repository Safety | Protecting private information and keeping GitHub professional. |
