@@ -29,9 +29,9 @@ I am a Year 1 E-commerce student at CADT in Phnom Penh. Through Week 7, I am bui
 
 | Tool | How I Use It |
 | :--- | :--- |
-| GitHub | Hosting my public portfolio repository and tracking my commit history |
-| Zotero | Collecting, tagging, backing up, and citing course and project references |
-| Markdown | Designing clean, readable documentation for my repository |
+| GitHub | Storing my portfolio and tracking changes. |
+| Zotero | Saving and organizing research sources. |
+| Markdown | Making my GitHub pages clear and easy to read. |
 
 ## Contact
 
