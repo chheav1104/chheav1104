@@ -36,4 +36,4 @@ I am a Year 1 E-commerce student at CADT in Phnom Penh. Through Week 7, I am bui
 ## Contact
 
 - GitHub: [github.com/chheav1104](https://github.com/chheav1104)
-- Telegram: [@Chheavvv](https://t.me/Chheavvv)
+- Telegram: [Contact me on Telegram](https://t.me/+85511256063)
